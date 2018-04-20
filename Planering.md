@@ -9,7 +9,12 @@ Jag ska på sidan om grillen ha bilder som man kan bläddra mellan med pilar vid
 
 ### Skisser
 
-Finns i misc-mappen
+![](https://github.com/itggot-elias-stenhede/slutprojekt-webbutveckling/blob/master/misc/huvudsida.png)
+![](https://github.com/itggot-elias-stenhede/slutprojekt-webbutveckling/blob/master/misc/huvudsida_mobil.png)
+![](https://github.com/itggot-elias-stenhede/slutprojekt-webbutveckling/blob/master/misc/layout_desktop_1.jpg)
+![](https://github.com/itggot-elias-stenhede/slutprojekt-webbutveckling/blob/master/misc/layout_desktop_2.jpg)
+![](https://github.com/itggot-elias-stenhede/slutprojekt-webbutveckling/blob/master/misc/layout_desktop_3.jpg)
+![](https://github.com/itggot-elias-stenhede/slutprojekt-webbutveckling/blob/master/misc/layout_mobil.jpg)
 
 ### Bildbehandling
 
