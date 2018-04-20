@@ -7,7 +7,7 @@ Hemsidan ska ha en startsida, en hemsida med information om grillen, och en sida
 
 Jag ska på sidan om grillen ha bilder som man kan bläddra mellan med pilar vid sidorna och ha en transition som gör att den sveper mellan olika bilder.
 
-2. Skisser
+### Skisser
 
 Finns i misc-mappen
 
