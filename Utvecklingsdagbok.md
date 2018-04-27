@@ -11,3 +11,17 @@ inget
 
 **Vad ska jag göra nästa gång?**
 Nästa gång ska jag fortsätta med min sida, det första jag ska göra är att se till så att den fungerar i chrome, just nu fungerar den bara i firefox, jag ska också fixa stasis.
+
+## 2018-04-27 
+
+**Vad har jag gjort idag?**
+Jag har fixat header för både chrome och firefox, footer samt börjat på startsidan.
+
+**Vad gick bra?**
+Jag blev nöjd med slutresultatet, men jag stötte på lite problem på vägen, bland annat ville inte footern lägga sig längst ner på sidan.
+
+**Vad gick mindre bra?**
+Det var mycket svårt att få sidan att fungera i både chrome och firefox.
+
+**Vad ska jag göra nästa gång?**
+Nästa gång ska jag redigera bilder i photoshop och fortsätta med sidan. 
