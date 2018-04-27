@@ -19,3 +19,5 @@ Jag ska på sidan om grillen ha bilder som man kan bläddra mellan med pilar vid
 ### Bildbehandling
 
 Jag ska photoshopa bilder på en grill och photoshopa bilder för att göra reklam vid sidorna om grillen.
+
+EDIT 1: Jag byter till ett nytt grid-mönster i main med 11 rader och 10 kolumner.
