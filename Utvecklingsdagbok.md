@@ -25,3 +25,17 @@ Det var mycket svårt att få sidan att fungera i både chrome och firefox.
 
 **Vad ska jag göra nästa gång?**
 Nästa gång ska jag redigera bilder i photoshop och fortsätta med sidan. 
+
+## 2018-05-04
+
+**Vad har jag gjort idag?**
+Jag har fixat 3 av bilderna i photoshop och detta är jag mycket nöjd med.
+
+**Vad gick bra?**
+Resultatet med bilderna blev bra
+
+**Vad gick mindre bra?**
+Jag hade lite problem med photoshop, och först använde jag inte lagermaskar men i slutresultatet gjorde jag det.
+
+**Vad ska jag göra nästa gång?**
+Nästa gång ska jag göra bilderna mindre i photoshop så att de går snabbare att skicka, jag ska också eventuellt göra reklamerna, och lägga till text på samtliga sidor. Lägga in bilden på grillen på grillsidan och skriva upp medlemmar.
