@@ -53,3 +53,17 @@ Jag fick inte javascript att fungera, något som inte är så förvånande då j
 
 **Vad ska jag göra nästa gång?**
 Jag ska lägga till media queries, fixa medlemssidan och javascript på grillsidan. Jag ska även fixa texten på sidorna. (Göra bilderna mindre så att de går att skicka snabbare.)
+
+## 2018-05-07
+
+**Vad har jag gjort idag?**
+Jag har lagt till text och nästan gjort färdigt media queries.
+
+**Vad gick bra?**
+Jag blev nöjd med det jag är färdig med hittills
+
+**Vad gick mindre bra?**
+Det är mycket text att skriva för att det ska bli perfekt.
+
+**Vad ska jag göra nästa gång?**
+Jag ska fixa medlems-sidan, media queries, och javascript om lärare finns, jag ska också göra bilderna mindre (igen)
