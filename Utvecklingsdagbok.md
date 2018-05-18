@@ -67,3 +67,17 @@ Det är mycket text att skriva för att det ska bli perfekt.
 
 **Vad ska jag göra nästa gång?**
 Jag ska fixa medlems-sidan, media queries, och javascript om lärare finns, jag ska också göra bilderna mindre (igen)
+
+## 2018-05-18 
+
+**Vad har jag gjort idag?**
+Idag har jag gjort skrivit lite text på medlems-sidan och fixat javascripten till bilderna som skulle bytas på grillsidan.
+
+**Vad gick bra?**
+Med lite hjälp från Daniel gick javascripten bra, jag är också ganska nöjd med hur mina mediq-queries fungerar.
+
+**Vad gick mindre bra?**
+Just nu blir headern större på medlemssidan, något jag nog kan fixa ganska snabbt.
+
+**Vad ska jag göra nästa gång?**
+Detta är min sista lektion men hemma ska jag fixa de sista små detaljerna, allt är i stort färdigt men det måste fortfarande finslipas.
