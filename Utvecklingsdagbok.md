@@ -81,3 +81,17 @@ Just nu blir headern större på medlemssidan, något jag nog kan fixa ganska sn
 
 **Vad ska jag göra nästa gång?**
 Detta är min sista lektion men hemma ska jag fixa de sista små detaljerna, allt är i stort färdigt men det måste fortfarande finslipas.
+
+## 2018-05-22 
+
+**Vad har jag gjort idag?**
+Jag har spelat in filmen om hur webbsidan fungerar.
+
+**Vad gick bra?**
+Det gick bra att spela in filmen, man kunde höra vad jag sa, något jag inte förväntade mig med datorns mikrofon.
+
+**Vad gick mindre bra?**
+Jag visade inte mina media queries för fler scenarion än mobil och fullscreen,.
+
+**Vad ska jag göra nästa gång?**
+Detta var sista gången jag arbetade med projektet.
